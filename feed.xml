@@ -6,7 +6,15 @@
   <link href="https://www.btcweekly.org/feed.xml" rel="self"/>
   <id>https://www.btcweekly.org/</id>
   <author><name>BTC Weekly</name></author>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <entry>
+    <title>Week 49 (2026) · BTC Weekly</title>
+    <link href="https://www.btcweekly.org/2026/week-49/"/>
+    <id>https://www.btcweekly.org/2026/week-49/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>A U.S. encryption warning puts Bitcoin&#39;s quantum plans on a deadline.</summary>
+    <content type="html">&lt;p&gt;A federal warning about AI-driven cryptography findings set off the heaviest day of realized losses in Bitcoin&amp;#39;s history and a developer pledge to draft post-quantum proposals by January, while Congress sent miners a bill for their grid costs and Jordan opened its banks to bitcoin custody.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Washington told its most sensitive networks to hurry toward quantum-safe encryption, and Bitcoin&amp;#39;s developers answered with a deadline of their own.&lt;/li&gt;&lt;li&gt;Congress sent the president a bill that names crypto mining among the power users who must pay their own way on the grid.&lt;/li&gt;&lt;li&gt;Jordan&amp;#39;s central bank, which outlawed bitcoin in 2014, has written the rules for its banks to hold it.&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <title>Week 48 (2026) · BTC Weekly</title>
     <link href="https://www.btcweekly.org/2026/week-48/"/>
