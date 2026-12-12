@@ -6,7 +6,15 @@
   <link href="https://www.btcweekly.org/feed.xml" rel="self"/>
   <id>https://www.btcweekly.org/</id>
   <author><name>BTC Weekly</name></author>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <entry>
+    <title>Week 50 (2026) · BTC Weekly</title>
+    <link href="https://www.btcweekly.org/2026/week-50/"/>
+    <id>https://www.btcweekly.org/2026/week-50/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Washington wrote crypto into brokerage and retirement rules as holders moved coins away from quantum risk.</summary>
+    <content type="html">&lt;p&gt;The SEC proposed rules for brokers to hold bitcoin beside securities and the Labor Department finalized a 401(k) safe harbor that covers crypto, while some $30 billion in bitcoin left quantum-exposed addresses in the week after a federal encryption warning.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;U.S. brokerages got a draft rulebook for keeping customers&amp;#39; bitcoin in the same accounts as their stocks.&lt;/li&gt;&lt;li&gt;Employers now have a legal shield for putting crypto on 401(k) menus.&lt;/li&gt;&lt;li&gt;Bitcoin&amp;#39;s quantum migration began on-chain before any protocol upgrade.&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <title>Week 49 (2026) · BTC Weekly</title>
     <link href="https://www.btcweekly.org/2026/week-49/"/>
