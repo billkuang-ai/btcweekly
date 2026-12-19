@@ -1,52 +1,5 @@
 [
  {
-  "date": "2023-12-14",
-  "composite": 84.9,
-  "label": "Robust",
-  "rawComposite": 60.5,
-  "smoothed": 62.647,
-  "subScores": {
-   "network": 84.7,
-   "demand": 31.4,
-   "holders": 43.8,
-   "liquidity": 83.7,
-   "leverage": 85.7
-  },
-  "inputs": {
-   "hashTrend": {
-    "raw": 1.0743,
-    "score": 78.1
-   },
-   "feeShare": {
-    "raw": 14.6076,
-    "score": 100
-   },
-   "corp30": {
-    "raw": null,
-    "score": null
-   },
-   "premium7": {
-    "raw": 0,
-    "score": 31.4
-   },
-   "exchFlow": {
-    "raw": 0.0529,
-    "score": 43.8
-   },
-   "stable30": {
-    "raw": 2.241,
-    "score": 83.7
-   },
-   "funding7": {
-    "raw": 12.0078,
-    "score": 85.7
-   }
-  },
-  "corpLevel": null,
-  "btc": 43033.1371560491,
-  "backfilled": true
- },
- {
   "date": "2023-12-15",
   "composite": 83.7,
   "label": "Robust",
@@ -51908,5 +51861,58 @@
   },
   "corpLevel": 1221095.3,
   "btc": 44877.3135677966
+ },
+ {
+  "date": "2026-12-19",
+  "composite": 33.6,
+  "label": "Strained",
+  "rawComposite": 39.2,
+  "smoothed": 39.02,
+  "subScores": {
+   "network": 32.1,
+   "demand": 12.6,
+   "holders": 99.7,
+   "liquidity": 11.6,
+   "leverage": 57.5
+  },
+  "inputs": {
+   "hashTrend": {
+    "raw": 0.9819,
+    "score": 18.4,
+    "asOf": "2026-12-19"
+   },
+   "feeShare": {
+    "raw": 0.8586,
+    "score": 64.1,
+    "asOf": "2026-12-19"
+   },
+   "corp30": {
+    "raw": -1794.86,
+    "score": 12.4,
+    "asOf": "2026-12-19"
+   },
+   "premium7": {
+    "raw": -0.1157,
+    "score": 12.9,
+    "asOf": "2026-12-19"
+   },
+   "exchFlow": {
+    "raw": -12.0038,
+    "score": 99.7,
+    "asOf": "2026-12-18"
+   },
+   "stable30": {
+    "raw": -1.9931,
+    "score": 11.6,
+    "asOf": "2026-12-19"
+   },
+   "funding7": {
+    "raw": -5.7051,
+    "score": 57.5,
+    "asOf": "2026-12-19"
+   }
+  },
+  "corpLevel": 1221095.3,
+  "btc": 45730.2537749211
  }
 ]
