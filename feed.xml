@@ -6,7 +6,15 @@
   <link href="https://www.btcweekly.org/feed.xml" rel="self"/>
   <id>https://www.btcweekly.org/</id>
   <author><name>BTC Weekly</name></author>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <entry>
+    <title>Week 52 (2026) · BTC Weekly</title>
+    <link href="https://www.btcweekly.org/2026/week-52/"/>
+    <id>https://www.btcweekly.org/2026/week-52/</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>Three governments rewrote how bitcoin is mined, taxed and sold.</summary>
+    <content type="html">&lt;p&gt;China proposed extending its mining ban to the machines themselves, Ukraine enacted a law to license and tax crypto, and Russia&amp;#39;s largest bank opened bitcoin trading to all its customers, each a state setting terms for a different part of the bitcoin economy.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;China wants building, storing or repairing a mining rig to count as mining — reaching the factories that make most of the world&amp;#39;s machines.&lt;/li&gt;&lt;li&gt;Ukraine ended years of crypto limbo with a signed law — and a tax bill that arrives in mid-2027.&lt;/li&gt;&lt;li&gt;Russia&amp;#39;s largest bank now sells bitcoin to any customer who passes an eight-question test.&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <title>Week 51 (2026) · BTC Weekly</title>
     <link href="https://www.btcweekly.org/2026/week-51/"/>
