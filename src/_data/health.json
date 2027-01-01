@@ -1,79 +1,79 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T06:58:29.104Z",
-  "date": "2026-12-31",
-  "composite": 43.8,
+  "generatedAt": "2027-01-01T07:23:05.341Z",
+  "date": "2027-01-01",
+  "composite": 43.6,
   "label": "Mixed",
-  "rawComposite": 45.6,
+  "rawComposite": 43.8,
   "subScores": {
-    "network": 20.8,
-    "demand": 21.7,
+    "network": 19.6,
+    "demand": 20,
     "holders": 98.4,
-    "liquidity": 27.9,
+    "liquidity": 21.9,
     "leverage": 100
   },
   "inputs": {
     "hashTrend": {
-      "raw": 0.9486,
-      "score": 4.1,
-      "asOf": "2026-12-31",
+      "raw": 0.9454,
+      "score": 2.7,
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "CoinMetrics",
-      "ma30EH": 936.1
+      "ma30EH": 934.1
     },
     "feeShare": {
-      "raw": 0.8232,
-      "score": 59.9,
-      "asOf": "2026-12-31",
+      "raw": 0.8185,
+      "score": 58.9,
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "CoinMetrics"
     },
     "corp30": {
       "raw": 3878.14,
-      "score": 21.7,
-      "asOf": "2026-12-31",
+      "score": 21.9,
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "CoinGecko",
       "trackedBTC": 1222595.3,
       "trackedCompanies": 25
     },
     "premium7": {
-      "raw": -0.088,
-      "score": 21.6,
-      "asOf": "2026-12-31",
+      "raw": -0.1009,
+      "score": 17,
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "Coinbase · OKX"
     },
     "exchFlow": {
-      "raw": -11.1255,
+      "raw": -11.5032,
       "score": 98.4,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "stale": false,
       "source": "CoinMetrics",
-      "exchangeBTC": 2418674.76136391
+      "exchangeBTC": 2413558.37046846
     },
     "stable30": {
-      "raw": -0.2593,
-      "score": 27.9,
-      "asOf": "2026-12-31",
+      "raw": -0.8546,
+      "score": 21.9,
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "DefiLlama",
-      "totalUSD": 278660694518.85
+      "totalUSD": 278144176568.7
     },
     "funding7": {
-      "raw": 4.8031,
+      "raw": 6.0941,
       "score": 100,
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "Deribit"
     }
   },
   "context": {
     "strategyBtc": 855000.21,
-    "mNav": 1.0135,
-    "strcPrice": 99.21
+    "mNav": 1.0107,
+    "strcPrice": 99.3
   },
-  "btcPrice": 49853.6489930684,
+  "btcPrice": 49262.8546198422,
   "priceCheck": {
     "days": 365,
     "weekly": 0.27,
