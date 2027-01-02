@@ -1,36 +1,36 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T07:23:05.341Z",
-  "date": "2027-01-01",
-  "composite": 43.6,
+  "generatedAt": "2027-01-02T06:53:24.452Z",
+  "date": "2027-01-02",
+  "composite": 43.4,
   "label": "Mixed",
   "rawComposite": 43.8,
   "subScores": {
-    "network": 19.6,
-    "demand": 20,
+    "network": 18.6,
+    "demand": 19.7,
     "holders": 98.4,
-    "liquidity": 21.9,
+    "liquidity": 24.1,
     "leverage": 100
   },
   "inputs": {
     "hashTrend": {
-      "raw": 0.9454,
-      "score": 2.7,
-      "asOf": "2027-01-01",
+      "raw": 0.9436,
+      "score": 2.2,
+      "asOf": "2027-01-02",
       "stale": false,
       "source": "CoinMetrics",
-      "ma30EH": 934.1
+      "ma30EH": 932
     },
     "feeShare": {
-      "raw": 0.8185,
-      "score": 58.9,
-      "asOf": "2027-01-01",
+      "raw": 0.7721,
+      "score": 56.8,
+      "asOf": "2027-01-02",
       "stale": false,
       "source": "CoinMetrics"
     },
     "corp30": {
       "raw": 3878.14,
-      "score": 21.9,
+      "score": 22.1,
       "asOf": "2027-01-01",
       "stale": false,
       "source": "CoinGecko",
@@ -38,32 +38,32 @@
       "trackedCompanies": 25
     },
     "premium7": {
-      "raw": -0.1009,
-      "score": 17,
-      "asOf": "2027-01-01",
+      "raw": -0.1063,
+      "score": 16,
+      "asOf": "2027-01-02",
       "stale": false,
       "source": "Coinbase · OKX"
     },
     "exchFlow": {
-      "raw": -11.5032,
+      "raw": -11.5255,
       "score": 98.4,
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "stale": false,
       "source": "CoinMetrics",
-      "exchangeBTC": 2413558.37046846
+      "exchangeBTC": 2417659.63481383
     },
     "stable30": {
-      "raw": -0.8546,
-      "score": 21.9,
-      "asOf": "2027-01-01",
+      "raw": -0.6697,
+      "score": 24.1,
+      "asOf": "2027-01-02",
       "stale": false,
       "source": "DefiLlama",
-      "totalUSD": 278144176568.7
+      "totalUSD": 278363026821.77
     },
     "funding7": {
-      "raw": 6.0941,
+      "raw": 5.4422,
       "score": 100,
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "stale": false,
       "source": "Deribit"
     }
@@ -73,7 +73,7 @@
     "mNav": 1.0107,
     "strcPrice": 99.3
   },
-  "btcPrice": 49262.8546198422,
+  "btcPrice": 47262.6187052776,
   "priceCheck": {
     "days": 365,
     "weekly": 0.27,
